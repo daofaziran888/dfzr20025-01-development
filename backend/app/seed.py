@@ -110,6 +110,7 @@ SEED_ROWS: dict[str, list[dict[str, Any]]] = {
             "审核状态": "已通过"
         },
     ],
+    "plan_review": [],
     "safety": [
         {
             "id": 1, "status": "已确认", "pending": False, "abnormal": False,

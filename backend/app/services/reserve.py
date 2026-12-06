@@ -11,6 +11,6 @@ class ReserveService(BaseModuleService):
     ACTION_HOLD = None
     LIST_FIELDS = ["矿区编号", "矿种", "探明储量", "可采储量", "评估日期", "评估机构", "有效期"]
     REQUIRED_FIELDS = ["矿区编号", "矿种", "探明储量"]
-    STATUS_ORDER = ["草稿", "待确认", "已确认", "已撤回"]
+    STATUS_ORDER = ["草稿", "待确认", "已确认", "已更正", "已撤回"]
     ACTION_RULES = {"提交确认": "待确认", "提交储量评估": "已确认", "撤回记录": "已撤回"}
     NEGATIVE_ACTIONS = ["撤回记录"]
